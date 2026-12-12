@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login | Scrap Morph</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="site-header"><div class="container nav"><a href="index.html" class="logo">Scrap<span>Morph</span></a><ul><li><a href="index.html" class="A1">Home</a></li><li><a href="marketplace.html" class="A2">Marketplace</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#categories">Metals</a></li></ul><div class="nav-actions"><a href="login.html" class="btn btn-outline">Login</a><a href="login.html" class="btn">Sign up</a></div></div></header>
+<main class="auth-wrap">
+<div class="auth-side"><h2>One platform for sellers and buyers</h2><p>Join India's growing community of metal recyclers and traders.</p>
+<ul><li>Transparent, live pricing</li><li>Verified business profiles</li><li>Easy listing and ordering</li><li>Secure payments and pickup support</li></ul></div>
+<div class="auth">
+ <input type="radio" name="mode" id="m-login" checked><input type="radio" name="mode" id="m-reg">
+ <input type="radio" name="role" id="r-buyer" checked><input type="radio" name="role" id="r-seller">
+ <div class="auth-card">
+  <h1 class="login-only">Welcome back</h1><h1 class="reg-only">Create your account</h1>
+  <p class="sub">Choose how you want to use Scrap Morph.</p>
+  <div class="seg" role="group" aria-label="Account type"><label for="r-buyer">I'm a Buyer</label><label for="r-seller">I'm a Seller</label></div>
+  <div class="seg" role="group" aria-label="Mode"><label for="m-login">Login</label><label for="m-reg">Register</label></div>
+  <form action="#" method="post" novalidate>
+   <div class="field reg-only"><label for="name">Full name</label><input id="name" type="text" placeholder="Your name"></div>
+   <div class="field seller-only"><label for="biz">Business / yard name</label><input id="biz" type="text" placeholder="e.g. Sri Metals"></div>
+   <div class="field seller-only"><label for="gst">GST number (optional)</label><input id="gst" type="text" placeholder="33ABCDE1234F1Z5"></div>
+   <div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com" required></div>
+   <div class="field reg-only"><label for="phone">Mobile number</label><input id="phone" type="tel" placeholder="+91 98765 43210"></div>
+   <div class="field"><label for="pw">Password</label><input id="pw" type="password" placeholder="Enter password" required></div>
+   <div class="row-between login-only"><label><input type="checkbox"> Remember me</label><a href="#">Forgot password?</a></div>
+   <button class="btn btn-block" type="submit">Continue</button>
+  </form>
+ </div>
+</div>
+</main>
+<script src="js/script.js"></script></body></html>
